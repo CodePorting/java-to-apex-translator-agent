@@ -16,10 +16,10 @@ The application only works on Windows OS.
 
    After registration, you will have access to your organization's own URL, for example:  
    
-   - https://aspose-dev-ed.develop.my.salesforce.com  
-   - or identical variant: https://aspose-dev-ed.develop.lightning.force.com  
+   - https://your-org.develop.my.salesforce.com  
+   - or identical variant: https://your-org.develop.lightning.force.com  
    
-   ***In the following instruction I will use https://aspose-dev-ed.develop.my.salesforce.com in examples, but you should replace all the links with your organisation url.***
+   ***In the following instruction I will use https://your-org.develop.my.salesforce.com in examples, but you should replace all the links with your organisation url.***
 
    Save this URL for accessing your organization.
    </details>
@@ -46,13 +46,13 @@ The application only works on Windows OS.
    After translation, there will likely be compilation errors that need to be resolved manually.  
    To do this, open the project in VSCode, right-click on the application name `force-app/main/default/classes`, and select `SFDX: deploy this source to org`.  
    The script will start the compilation and highlight errors. If there are no errors, it will deploy to your developer organization on SalesForce.  
-   After successful deployment, you can view the deployed files at the link: https://aspose-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home
+   After successful deployment, you can view the deployed files at the link: https://your-org.develop.my.salesforce.com/lightning/setup/ApexClasses/home
    If your application sends API requests to external services, the address must be registered in advance:
-   https://aspose-dev-ed.develop.my.salesforce.com/lightning/setup/SecurityRemoteProxy/home
+   https://your-org.develop.my.salesforce.com/lightning/setup/SecurityRemoteProxy/home
 
 ## Translator configuration
 
-	SFOrganisarion = your salesforce organisation url i.e. "aspose-dev-ed.develop.my.salesforce.com";
+	SFOrganisarion = your salesforce organisation url i.e. "your-org.develop.my.salesforce.com";
     sourcePath = path to your translating java project root
     targetPath = path to the folder where translated apex project will appear
     projectName = translating project name
@@ -70,7 +70,7 @@ The application only works on Windows OS.
 ## Running Tests
 - Go to SalesForce in the browser, open the Developer Console via the menu **Test -> New Run**, and select tests.
 - Tests (and any classes) can also be run using the menu **Debug -> Open Execute Anonymous Window**.
-- If tests use test files, they must be uploaded to the system in advance https://aspose-dev-ed.develop.my.salesforce.com/lightning/o/ContentDocument/home.  
+- If tests use test files, they must be uploaded to the system in advance https://your-org.develop.my.salesforce.com/lightning/o/ContentDocument/home.  
 ***Apex unit tests are prohibited from calling external apis.***
 
 
@@ -79,13 +79,13 @@ The application only works on Windows OS.
 
 Please do not forget to update your own organization's URL in the followting links:
 
-- **Class List:** https://aspose-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home
+- **Class List:** https://your-org.develop.my.salesforce.com/lightning/setup/ApexClasses/home
   
-- **File List:** For example, if you need to use test files: https://aspose-dev-ed.develop.my.salesforce.com/lightning/o/ContentDocument/home. 
+- **File List:** For example, if you need to use test files: https://your-org.develop.my.salesforce.com/lightning/o/ContentDocument/home. 
   By default, files are added without an extension, but you can add an extension to the file name.
 
 - **External API Access Settings:** If your application sends API requests to external services, the address must be registered in advance:
-  https://aspose-dev-ed.develop.my.salesforce.com/lightning/setup/SecurityRemoteProxy/home
+  https://your-org.develop.my.salesforce.com/lightning/setup/SecurityRemoteProxy/home
 
 - **Developer Console:** Go to the Salesforce web page, click the gear icon in the upper right corner and select Developer Console from the context menu.
 
